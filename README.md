@@ -8,6 +8,8 @@ The project is also being developed under the public-facing name **NarrAIator**.
 
 VTCOP is not intended to be merely an AI dungeon master, map generator, token creator, or conventional VTT. Those are individual parts of a larger platform in which the campaign itself is computationally managed: the world has an authoritative state, actions are validated before they change that state, each participant receives only the information available to their character, and every accepted outcome becomes part of a replayable campaign history.
 
+> **Canonical repository status (2026-12-08):** This branch currently contains documentation only. The capabilities described below are design targets, not verified executable features in this repository.
+
 ## Project status
 
 > **Current phase: architecture and product definition**
